@@ -1,0 +1,1 @@
+The most frequently accessed hidden folder is the user's Library folder, which contains application support, settings, and caches. You can quickly navigate to it without showing all hidden files.
